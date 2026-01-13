@@ -1,3 +1,1 @@
-gunicorn gastos_api.app:app
-
-
+web: gunicorn --pythonpath gastos_api app:app
